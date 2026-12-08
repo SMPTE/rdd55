@@ -10,6 +10,8 @@ Please report issues at <https://github.com/SMPTE/rdd55/issues>.
 
 ## Contributing
 
+The public review will end no earlier then 2027-01-15 and no later then 2027-02-28
+
 All previously published version(s) of this document can be found at <https://pub.smpte.org/doc/rdd55/>
 
 The revision of this document is available in this repository as a downloadable ZIP file.
